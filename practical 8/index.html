@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MARWADI UNIVERSITY</title>
+
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <script src="js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    
+    .navbar {
+      background: linear-gradient(90deg, #0062E6, #33AEFF);
+    }
+    .navbar-brand {
+      font-weight: bold;
+      color: #fff !important;
+    }
+    .nav-link {
+      color: #f1f1f1 !important;
+      transition: 0.3s;
+    }
+    .nav-link:hover {
+      color: #ffdd57 !important;
+    }
+
+    section {
+      padding: 70px 0;
+    }
+    .section-title {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 30px;
+      text-align: center;
+      color: #212529;
+    }
+
+    #vision {
+      background: rgb(55, 220, 231);
+      color: #ffffff;
+    }
+
+    #mission .list-group-item {
+      border: none;
+      background: #f8f9fa;
+      margin: 5px 0;
+      border-radius: 8px;
+      font-size: 1.1rem;
+    }
+
+    #psos {
+      background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%);
+    }
+    .alert {
+      font-weight: 500;
+      border-radius: 12px;
+      font-size: 1rem;
+    }
+
+    .courses .btn {
+      margin: 10px;
+      border-radius: 50px;
+      padding: 12px 30px;
+      font-weight: 600;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .courses .btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    #gallery {
+      background: #f9f9f9;
+    }
+    .gallery-img {
+      border-radius: 12px;
+      max-width: 250px;
+      transition: transform 0.3s;
+    }
+    .gallery-img:hover {
+      transform: scale(1.05);
+    }
+
+    #recruiters {
+      background: linear-gradient(135deg, #c3cfe2 0%, #f5f7fa 100%);
+    }
+    .recruiters .card {
+      border: none;
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .recruiters .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    /* ✅ Make recruiter logos same size */
+    .recruiter-logo {
+      width: 150px;
+      height: 100px;
+      object-fit: contain;
+      margin: 0 auto;
+      display: block;
+    }
+
+    footer {
+      background: #212529;
+      color: #f8f9fa;
+      text-align: center;
+      padding: 20px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#"><i class="bi bi-mortarboard-fill me-2"></i>MARWADI UNIVERSITY</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#vision">Vision</a></li>
+          <li class="nav-item"><a class="nav-link" href="#mission">Mission</a></li>
+          <li class="nav-item"><a class="nav-link" href="#psos">PSOs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#recruiters">Recruiters</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section id="vision">
+    <div class="container text-center">
+      <h2 class="section-title text-dark"><i class="bi bi-lightbulb-fill me-2"></i>Vision</h2>
+      <p class="lead">To impart quality technical education through research, innovation and teamwork to create professionally superior and ethically strong manpower.</p>
+    </div>
+  </section>
+
+  <section id="mission">
+    <div class="container">
+      <h2 class="section-title"><i class="bi bi-flag-fill me-2"></i>Mission</h2>
+      <ul class="list-group shadow">
+        <li class="list-group-item"><i class="bi bi-laptop me-2"></i>Provide ICT enabled teaching and learning environment.</li>
+        <li class="list-group-item"><i class="bi bi-people-fill me-2"></i>Enable students to become digital age literates and professionals.</li>
+        <li class="list-group-item"><i class="bi bi-cpu-fill me-2"></i>Provide knowledge and skills to succeed as engineers and entrepreneurs.</li>
+        <li class="list-group-item"><i class="bi bi-bookmark-star-fill me-2"></i>Prepare graduates for lifelong learning and ethical challenges.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="psos">
+    <div class="container">
+      <h2 class="section-title"><i class="bi bi-check2-circle me-2"></i>Program Specific Outcomes (PSOs)</h2>
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <div class="alert alert-primary"><i class="bi bi-code-slash me-2"></i>PSO1: Demonstrate skills and competence in the analysis, design and development of computer-based systems addressing industrial and social issues.</div>
+        </div>
+        <div class="col-md-6 mb-3">
+          <div class="alert alert-success"><i class="bi bi-shield-lock-fill me-2"></i>PSO2: Tackle future technological challenges in areas like security, AR, IoT, etc.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses">
+    <div class="container text-center courses">
+      <h2 class="section-title"><i class="bi bi-journal-code me-2"></i>Courses Offered</h2>
+      <button class="btn btn-dark"><i class="bi bi-laptop-fill me-2"></i>B.Tech - CSE</button>
+      <button class="btn btn-primary"><i class="bi bi-cpu-fill me-2"></i>B.Tech - AI/ML</button>
+      <button class="btn btn-success"><i class="bi bi-shield-lock-fill me-2"></i>M.Tech - Cyber Security</button>
+      <button class="btn btn-danger"><i class="bi bi-mortarboard-fill me-2"></i>PhD - Computer Engineering</button>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="container text-center">
+      <h2 class="section-title"><i class="bi bi-images me-2"></i>Image Gallery of Events</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-3 col-6 mb-4">
+          <img src="image/WhatsApp Image 2025-10-05 at 19.16.36_e03b3427.jpg" class="gallery-img img-fluid" alt="Event 1">
+        </div>
+        <div class="col-md-3 col-6 mb-4">
+          <img src="image/WhatsApp Image 2025-10-05 at 19.16.35_88decc52.jpg" class="gallery-img img-fluid" alt="Event 2">
+        </div>
+        <div class="col-md-3 col-6 mb-4">
+          <img src="image/WhatsApp Image 2025-10-05 at 19.16.34_6d3561ed.jpg" class="gallery-img img-fluid" alt="Event 3">
+        </div>
+        <div class="col-md-3 col-6 mb-4">
+          <img src="image/WhatsApp Image 2025-10-05 at 19.16.34_99c562b2.jpg" class="gallery-img img-fluid" alt="Event 4">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="recruiters">
+    <div class="container">
+      <h2 class="section-title"><i class="bi bi-building me-2"></i>Top Recruiters</h2>
+      <div class="row text-center recruiters">
+        <div class="col-md-3 col-sm-6 mb-4">
+          <div class="card p-4">
+            <img src="image/WhatsApp Image 2025-10-05 at 19.25.33_6f586986.jpg" class="recruiter-logo img-fluid" alt="Google">
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6 mb-4">
+          <div class="card p-4">
+            <img src="image/WhatsApp Image 2025-10-05 at 19.25.33_0cde8fe7.jpg" class="recruiter-logo img-fluid" alt="Microsoft">
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6 mb-4">
+          <div class="card p-4">
+            <img src="image/WhatsApp Image 2025-10-05 at 19.25.34_4f952205.jpg" class="recruiter-logo img-fluid" alt="Amazon">
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6 mb-4">
+          <div class="card p-4">
+            <img src="image/WhatsApp Image 2025-10-05 at 19.37.37_00fb6c3f.jpg" class="recruiter-logo img-fluid" alt="Gamezope">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 My College. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
